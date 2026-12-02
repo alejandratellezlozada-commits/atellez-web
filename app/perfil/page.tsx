@@ -6,7 +6,7 @@ import Image from "next/image";
 export const metadata: Metadata = {
   title: "Perfil de la Dra. Alejandra Téllez — Dermatóloga en Bogotá",
   description:
-    "Conoce el perfil de la Dra. Alejandra Téllez: formación en Universidad de Los Andes, Tulane University y Hospital Italiano de Buenos Aires. Vocera Abbott para ácido hialurónico, embajadora Fagron. 8+ años de experiencia.",
+    "Conoce a la Dra. Alejandra Téllez, dermatóloga en Bogotá: formada en Los Andes, Tulane y Buenos Aires. Vocera Abbott, embajadora Fagron y entrevistada en TV y radio.",
   alternates: alternatesFor("/perfil", "es"),
   openGraph: {
     title: "Perfil — Dra. Alejandra Téllez, Dermatóloga Bogotá",
@@ -18,10 +18,11 @@ export const metadata: Metadata = {
 
 const education = [
   {
-    institution: "Corea del Sur",
+    institution: "Abbott — Corea del Sur",
     location: "Corea del Sur",
     type: "Formación Internacional",
-    description: "Fellowship en dermatología estética y técnicas avanzadas de inyectables.",
+    description: "Curso intensivo en aplicación de ácido hialurónico con el laboratorio Abbott.",
+    course: true,
   },
   {
     institution: "Tulane University",
@@ -61,8 +62,11 @@ const affiliations = [
   { name: "EADV — European Academy of Dermatology and Venereology", role: "Miembro internacional" },
   { name: "Abbott Estética", role: "Vocera oficial — Ácido hialurónico e inyectables" },
   { name: "Fagron Colombia", role: "Embajadora Nacional" },
+  { name: "Skymedic y Laserium Med", role: "Speaker — Charlas y talleres para profesionales" },
   { name: "Congresos nacionales e internacionales", role: "Speaker y ponente" },
   { name: "Congreso Internacional — Taiwán", role: "Conferencista internacional" },
+  { name: "Televisión: Citytv, Canal Capital y Claro TV", role: "Entrevistada como experta en dermatología" },
+  { name: "Radio: Caracol Radio, RCN Radio y Vibra Bogotá", role: "Entrevistada como experta en dermatología" },
   { name: "Exosomas en Colombia", role: "Pionera en la introducción y aplicación clínica de exosomas en Colombia" },
 ];
 
@@ -79,7 +83,7 @@ export default function PerfilPage() {
       { "@type": "EducationalOccupationalCredential", credentialCategory: "license", name: "Matrícula Profesional 1030537845" },
     ],
     knowsLanguage: [{ "@type": "Language", name: "Spanish" }, { "@type": "Language", name: "English" }],
-    alumniOf: education.map((e) => ({ "@type": "CollegeOrUniversity", name: e.institution, address: { "@type": "PostalAddress", addressLocality: e.location } })),
+    alumniOf: education.filter((e) => !e.course).map((e) => ({ "@type": "CollegeOrUniversity", name: e.institution, address: { "@type": "PostalAddress", addressLocality: e.location } })),
     memberOf: { "@type": "MedicalOrganization", name: "AsoColDerma — Asociación Colombiana de Dermatología" },
     aggregateRating: { "@type": "AggregateRating", ratingValue: "5", reviewCount: "531" },
   };
@@ -176,9 +180,11 @@ export default function PerfilPage() {
                 }}
               >
                 La Dra. Alejandra Téllez es médica dermatóloga con más de 8 años de experiencia clínica
-                y estética en Bogotá. Su formación incluye centros de excelencia en Colombia, Argentina y
-                Estados Unidos, lo que le permite ofrecer tratamientos de vanguardia con los más altos
-                estándares internacionales.
+                y estética en Bogotá. Su formación incluye centros de excelencia en Colombia, Argentina,
+                Estados Unidos y Corea del Sur, lo que le permite ofrecer tratamientos de vanguardia con los
+                más altos estándares internacionales. Es speaker nacional e internacional y ha sido
+                entrevistada en medios como Citytv, Canal Capital, Claro TV, Caracol Radio, RCN Radio y
+                Vibra Bogotá.
               </p>
               <p
                 style={{
@@ -433,7 +439,7 @@ export default function PerfilPage() {
                 lineHeight: 1.1,
               }}
             >
-              Afiliaciones y Embajadas
+              Afiliaciones, Embajadas y Medios
             </h2>
             <div style={{ width: "48px", height: "1px", backgroundColor: "var(--color-gold)", marginTop: "1.25rem" }} />
           </div>

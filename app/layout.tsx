@@ -94,7 +94,6 @@ const schemaOrg = {
         { "@type": "CollegeOrUniversity", name: "Centro Dermatológico Federico Lleras Acosta" },
         { "@type": "CollegeOrUniversity", name: "Tulane University" },
         { "@type": "CollegeOrUniversity", name: "Hospital Italiano de Buenos Aires" },
-        { "@type": "CollegeOrUniversity", name: "Fellowship Corea del Sur" },
       ],
       memberOf: {
         "@type": "MedicalOrganization",

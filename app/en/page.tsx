@@ -113,7 +113,7 @@ const credentials = [
   { label: "Universidad de Los Andes", type: "Education" },
 
   { label: "Tulane University, New Orleans", type: "International" },
-  { label: "South Korea — Fellowship in Aesthetic Dermatology", type: "International" },
+  { label: "South Korea — Hyaluronic acid course with Abbott", type: "International" },
   { label: "Hospital Italiano de Buenos Aires", type: "International" },
   { label: "Centro Dermatológico Federico Lleras Acosta", type: "Residency" },
   { label: "Abbott Spokesperson — Hyaluronic Acid", type: "Ambassador" },

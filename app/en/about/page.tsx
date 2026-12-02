@@ -6,7 +6,7 @@ import { alternatesFor } from "@/lib/i18n";
 export const metadata: Metadata = {
   title: "About Dr. Alejandra Téllez — Dermatologist in Bogotá",
   description:
-    "Meet Dr. Alejandra Téllez: trained at Universidad de Los Andes, Tulane University and Hospital Italiano de Buenos Aires. Abbott spokesperson for hyaluronic acid, Fagron ambassador. 8+ years of experience.",
+    "Meet Dr. Alejandra Téllez, dermatologist in Bogotá: trained at Los Andes, Tulane and Buenos Aires. Abbott spokesperson, Fagron ambassador and TV and radio guest expert.",
   alternates: alternatesFor("/perfil", "en"),
   openGraph: {
     title: "About — Dr. Alejandra Téllez, Dermatologist in Bogotá",
@@ -18,10 +18,11 @@ export const metadata: Metadata = {
 
 const education = [
   {
-    institution: "South Korea",
+    institution: "Abbott — South Korea",
     location: "South Korea",
     type: "International Training",
-    description: "Fellowship in aesthetic dermatology and advanced injectable techniques.",
+    description: "Intensive course in hyaluronic acid injection with Abbott.",
+    course: true,
   },
   {
     institution: "Tulane University",
@@ -61,8 +62,11 @@ const affiliations = [
   { name: "EADV — European Academy of Dermatology and Venereology", role: "International member" },
   { name: "Abbott Aesthetics", role: "Official spokesperson — Hyaluronic acid and injectables" },
   { name: "Fagron Colombia", role: "National Ambassador" },
+  { name: "Skymedic and Laserium Med", role: "Speaker — Talks and workshops for professionals" },
   { name: "National and international conferences", role: "Speaker and presenter" },
   { name: "International Congress — Taiwan", role: "International speaker" },
+  { name: "TV: Citytv, Canal Capital and Claro TV", role: "Interviewed as a dermatology expert" },
+  { name: "Radio: Caracol Radio, RCN Radio and Vibra Bogotá", role: "Interviewed as a dermatology expert" },
   { name: "Exosomes in Colombia", role: "Pioneer in introducing and clinically applying exosomes in Colombia" },
 ];
 
@@ -79,7 +83,7 @@ export default function PerfilPage() {
       { "@type": "EducationalOccupationalCredential", credentialCategory: "license", name: "Professional License 1030537845" },
     ],
     knowsLanguage: [{ "@type": "Language", name: "Spanish" }, { "@type": "Language", name: "English" }],
-    alumniOf: education.map((e) => ({ "@type": "CollegeOrUniversity", name: e.institution, address: { "@type": "PostalAddress", addressLocality: e.location } })),
+    alumniOf: education.filter((e) => !e.course).map((e) => ({ "@type": "CollegeOrUniversity", name: e.institution, address: { "@type": "PostalAddress", addressLocality: e.location } })),
     memberOf: { "@type": "MedicalOrganization", name: "AsoColDerma — Asociación Colombiana de Dermatología" },
     aggregateRating: { "@type": "AggregateRating", ratingValue: "5", reviewCount: "531" },
   };
@@ -175,7 +179,7 @@ export default function PerfilPage() {
                   fontSize: "0.9375rem",
                 }}
               >
-                Dr. Alejandra Téllez is a board-certified dermatologist with over 8 years of clinical and aesthetic experience in Bogotá. Her training includes centers of excellence in Colombia, Argentina and the United States, allowing her to offer cutting-edge treatments to the highest international standards.
+                Dr. Alejandra Téllez is a board-certified dermatologist with over 8 years of clinical and aesthetic experience in Bogotá. Her training includes centers of excellence in Colombia, Argentina, the United States and South Korea, allowing her to offer cutting-edge treatments to the highest international standards. She is a national and international speaker and has been interviewed by media outlets such as Citytv, Canal Capital, Claro TV, Caracol Radio, RCN Radio and Vibra Bogotá.
               </p>
               <p
                 style={{
@@ -428,7 +432,7 @@ export default function PerfilPage() {
                 lineHeight: 1.1,
               }}
             >
-              Affiliations & Ambassadorships
+              Affiliations, Ambassadorships & Media
             </h2>
             <div style={{ width: "48px", height: "1px", backgroundColor: "var(--color-gold)", marginTop: "1.25rem" }} />
           </div>
