@@ -1,44 +1,196 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="Alcohol y piel: copas de celebración, luna de trasnocho y vaso de agua">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="Alcohol y piel: brindis navideño con copas de champaña, luna de trasnocho y vaso de agua">
   <defs>
-    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#F7F0F0"/>
-      <stop offset="50%" stop-color="#FAFAF9"/>
-      <stop offset="100%" stop-color="#EFF3F8"/>
+    <!-- cielo nocturno -->
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#14213A"/>
+      <stop offset="55%" stop-color="#1D2E4A"/>
+      <stop offset="100%" stop-color="#3A2F45"/>
     </linearGradient>
-    <radialGradient id="glow" cx="50%" cy="20%" r="60%">
-      <stop offset="0%" stop-color="#1D2E4A" stop-opacity="0.07"/>
-      <stop offset="65%" stop-color="#1D2E4A" stop-opacity="0"/>
+    <radialGradient id="warm" cx="50%" cy="62%" r="55%">
+      <stop offset="0%" stop-color="#E8B77A" stop-opacity="0.38"/>
+      <stop offset="45%" stop-color="#C4827A" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#C4827A" stop-opacity="0"/>
     </radialGradient>
+    <!-- mesa -->
+    <linearGradient id="table" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F3E7E2"/>
+      <stop offset="100%" stop-color="#D9C3BC"/>
+    </linearGradient>
+    <!-- champaña -->
+    <linearGradient id="champ" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FCE7B0"/>
+      <stop offset="55%" stop-color="#EBC27A"/>
+      <stop offset="100%" stop-color="#C99549"/>
+    </linearGradient>
+    <!-- cristal -->
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.55"/>
+      <stop offset="25%" stop-color="#FFFFFF" stop-opacity="0.12"/>
+      <stop offset="75%" stop-color="#FFFFFF" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.4"/>
+    </linearGradient>
+    <!-- agua -->
+    <linearGradient id="water" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#CFE3F2" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#7FA3C4" stop-opacity="0.75"/>
+    </linearGradient>
+    <!-- luna -->
+    <radialGradient id="moonglow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFF4DC" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#FFF4DC" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="blur8" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="8"/></filter>
+    <filter id="blur3" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3"/></filter>
+    <filter id="soft" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="1.2"/></filter>
+    <!-- forma de copa (cáliz) -->
+    <path id="bowl" d="M-46,-150 L46,-150 C46,-82 30,-34 0,-24 C-30,-34 -46,-82 -46,-150 Z"/>
+    <clipPath id="bowlclip"><use href="#bowl"/></clipPath>
   </defs>
-  <rect width="1200" height="675" fill="url(#bg)"/>
-  <rect width="1200" height="675" fill="url(#glow)"/>
 
-  <!-- ícono: dos copas brindando, luna y vaso de agua -->
-  <g transform="translate(600,300)" fill="none" stroke="#1D2E4A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-    <!-- copa izquierda -->
-    <g transform="rotate(-12 -60 0)">
-      <path d="M-88,-70 L-32,-70 C-32,-30 -44,-10 -60,-6 C-76,-10 -88,-30 -88,-70 Z"/>
-      <path d="M-84,-48 L-36,-48" stroke="#C4827A"/>
-      <path d="M-60,-6 L-60,60"/>
-      <path d="M-80,60 L-40,60"/>
-    </g>
-    <!-- copa derecha -->
-    <g transform="rotate(12 0 0)">
-      <path d="M-28,-70 L28,-70 C28,-30 16,-10 0,-6 C-16,-10 -28,-30 -28,-70 Z"/>
-      <path d="M-24,-48 L24,-48" stroke="#C4827A"/>
-      <path d="M0,-6 L0,60"/>
-      <path d="M-20,60 L20,60"/>
-    </g>
-    <!-- destellos del brindis -->
-    <path d="M-34,-100 L-34,-86 M-41,-93 L-27,-93" stroke="#B8966C"/>
-    <!-- luna (trasnocho) -->
-    <path d="M-150,-96 A26,26 0 1,0 -122,-124 A20,20 0 1,1 -150,-96 Z" stroke="#B8966C"/>
-    <!-- vaso de agua -->
-    <path d="M70,-30 L76,60 L114,60 L120,-30 Z"/>
-    <path d="M73,0 C86,-6 104,6 117,0" stroke="#7FA3C4"/>
-    <path d="M95,-56 C88,-46 88,-40 95,-36 C102,-40 102,-46 95,-56 Z" stroke="#7FA3C4"/>
+  <!-- fondo -->
+  <rect width="1200" height="675" fill="url(#sky)"/>
+  <rect width="1200" height="675" fill="url(#warm)"/>
+
+  <!-- bokeh de luces navideñas -->
+  <g filter="url(#blur8)">
+    <circle cx="120" cy="170" r="34" fill="#E8B77A" opacity="0.35"/>
+    <circle cx="250" cy="90" r="22" fill="#C4827A" opacity="0.35"/>
+    <circle cx="330" cy="250" r="40" fill="#E8B77A" opacity="0.22"/>
+    <circle cx="900" cy="120" r="30" fill="#E8B77A" opacity="0.3"/>
+    <circle cx="1010" cy="230" r="44" fill="#C4827A" opacity="0.28"/>
+    <circle cx="1110" cy="110" r="24" fill="#F3D9A4" opacity="0.35"/>
+    <circle cx="820" cy="300" r="26" fill="#F3D9A4" opacity="0.22"/>
+    <circle cx="60" cy="330" r="28" fill="#C4827A" opacity="0.25"/>
+    <circle cx="1150" cy="360" r="32" fill="#E8B77A" opacity="0.22"/>
+    <circle cx="460" cy="70" r="18" fill="#F3D9A4" opacity="0.3"/>
+    <circle cx="720" cy="60" r="20" fill="#C4827A" opacity="0.3"/>
   </g>
 
-  <!-- línea dorada -->
-  <rect x="574" y="410" width="52" height="1.5" fill="#B8966C"/>
+  <!-- guirnalda de luces -->
+  <path d="M0,40 Q150,110 300,52 T600,58 T900,52 T1200,44" fill="none" stroke="#0F1A2E" stroke-width="2" opacity="0.7"/>
+  <g>
+    <g fill="#F3D9A4">
+      <circle cx="60" cy="66" r="5"/><circle cx="150" cy="84" r="5"/><circle cx="240" cy="70" r="5"/>
+      <circle cx="360" cy="52" r="5"/><circle cx="450" cy="72" r="5"/><circle cx="540" cy="66" r="5"/>
+      <circle cx="660" cy="52" r="5"/><circle cx="750" cy="72" r="5"/><circle cx="840" cy="64" r="5"/>
+      <circle cx="960" cy="52" r="5"/><circle cx="1050" cy="68" r="5"/><circle cx="1140" cy="56" r="5"/>
+    </g>
+    <g fill="#F3D9A4" opacity="0.35" filter="url(#blur3)">
+      <circle cx="60" cy="66" r="12"/><circle cx="150" cy="84" r="12"/><circle cx="240" cy="70" r="12"/>
+      <circle cx="360" cy="52" r="12"/><circle cx="450" cy="72" r="12"/><circle cx="540" cy="66" r="12"/>
+      <circle cx="660" cy="52" r="12"/><circle cx="750" cy="72" r="12"/><circle cx="840" cy="64" r="12"/>
+      <circle cx="960" cy="52" r="12"/><circle cx="1050" cy="68" r="12"/><circle cx="1140" cy="56" r="12"/>
+    </g>
+  </g>
+
+  <!-- luna y estrellas (trasnocho) -->
+  <circle cx="230" cy="200" r="90" fill="url(#moonglow)"/>
+  <path d="M252,158 A48,48 0 1,0 268,236 A38,38 0 1,1 252,158 Z" fill="#FFF1D6"/>
+  <g fill="#FFF1D6">
+    <path d="M150,130 l3,8 8,3 -8,3 -3,8 -3,-8 -8,-3 8,-3 z" opacity="0.9"/>
+    <path d="M330,170 l2,6 6,2 -6,2 -2,6 -2,-6 -6,-2 6,-2 z" opacity="0.8"/>
+    <path d="M300,110 l2,5 5,2 -5,2 -2,5 -2,-5 -5,-2 5,-2 z" opacity="0.7"/>
+    <circle cx="380" cy="210" r="2" opacity="0.7"/>
+    <circle cx="110" cy="240" r="2" opacity="0.6"/>
+    <circle cx="960" cy="180" r="2" opacity="0.6"/>
+    <circle cx="1080" cy="300" r="2" opacity="0.5"/>
+  </g>
+
+  <!-- mesa -->
+  <path d="M0,540 Q600,500 1200,540 L1200,675 L0,675 Z" fill="url(#table)"/>
+  <path d="M0,540 Q600,500 1200,540" fill="none" stroke="#FFFFFF" stroke-opacity="0.6" stroke-width="2"/>
+
+  <!-- sombras sobre la mesa -->
+  <g fill="#1D2E4A" opacity="0.18" filter="url(#blur8)">
+    <ellipse cx="520" cy="552" rx="70" ry="10"/>
+    <ellipse cx="680" cy="552" rx="70" ry="10"/>
+    <ellipse cx="905" cy="556" rx="70" ry="11"/>
+  </g>
+
+  <!-- brillo cálido del brindis -->
+  <circle cx="600" cy="400" r="70" fill="#F3D9A4" opacity="0.22" filter="url(#blur8)"/>
+
+  <!-- copa izquierda -->
+  <g transform="translate(520,545) rotate(14)">
+    <g clip-path="url(#bowlclip)">
+      <rect x="-60" y="-118" width="120" height="100" fill="url(#champ)"/>
+      <path d="M-60,-118 Q-20,-124 0,-118 T60,-118" fill="#FFF6DD" opacity="0.8"/>
+      <g fill="#FFF8E6" opacity="0.85">
+        <circle cx="-14" cy="-50" r="2.2"/><circle cx="-8" cy="-68" r="1.8"/><circle cx="-16" cy="-86" r="2"/>
+        <circle cx="-10" cy="-104" r="1.6"/><circle cx="10" cy="-60" r="1.6"/><circle cx="14" cy="-80" r="2.2"/>
+        <circle cx="8" cy="-98" r="1.6"/><circle cx="20" cy="-110" r="1.4"/><circle cx="0" cy="-42" r="1.4"/>
+      </g>
+    </g>
+    <use href="#bowl" fill="url(#glass)" stroke="#FFFFFF" stroke-opacity="0.85" stroke-width="2.2"/>
+    <path d="M-34,-140 C-34,-100 -26,-66 -14,-46" fill="none" stroke="#FFFFFF" stroke-opacity="0.7" stroke-width="3" stroke-linecap="round" filter="url(#soft)"/>
+    <path d="M0,-24 L0,0" stroke="#FFFFFF" stroke-opacity="0.75" stroke-width="3"/>
+  </g>
+
+  <!-- copa derecha -->
+  <g transform="translate(680,545) rotate(-14)">
+    <g clip-path="url(#bowlclip)">
+      <rect x="-60" y="-116" width="120" height="100" fill="url(#champ)"/>
+      <path d="M-60,-116 Q-20,-122 0,-116 T60,-116" fill="#FFF6DD" opacity="0.8"/>
+      <g fill="#FFF8E6" opacity="0.85">
+        <circle cx="12" cy="-52" r="2.2"/><circle cx="6" cy="-70" r="1.8"/><circle cx="14" cy="-88" r="2"/>
+        <circle cx="8" cy="-104" r="1.6"/><circle cx="-10" cy="-62" r="1.6"/><circle cx="-14" cy="-82" r="2.2"/>
+        <circle cx="-8" cy="-98" r="1.6"/><circle cx="-20" cy="-108" r="1.4"/><circle cx="0" cy="-40" r="1.4"/>
+      </g>
+    </g>
+    <use href="#bowl" fill="url(#glass)" stroke="#FFFFFF" stroke-opacity="0.85" stroke-width="2.2"/>
+    <path d="M34,-140 C34,-100 26,-66 14,-46" fill="none" stroke="#FFFFFF" stroke-opacity="0.7" stroke-width="3" stroke-linecap="round" filter="url(#soft)"/>
+    <path d="M0,-24 L0,0" stroke="#FFFFFF" stroke-opacity="0.75" stroke-width="3"/>
+  </g>
+
+  <!-- bases planas de las copas -->
+  <ellipse cx="520" cy="547" rx="34" ry="6" fill="#FFFFFF" fill-opacity="0.35" stroke="#FFFFFF" stroke-opacity="0.85" stroke-width="2"/>
+  <ellipse cx="680" cy="547" rx="34" ry="6" fill="#FFFFFF" fill-opacity="0.35" stroke="#FFFFFF" stroke-opacity="0.85" stroke-width="2"/>
+
+  <!-- destello del choque de copas -->
+  <g transform="translate(600,405)">
+    <circle r="26" fill="#FFF4DC" opacity="0.45" filter="url(#blur8)"/>
+    <path d="M0,-30 L5,-5 30,0 5,5 0,30 -5,5 -30,0 -5,-5 Z" fill="#FFF8E6"/>
+    <path d="M0,-14 L2,-2 14,0 2,2 0,14 -2,2 -14,0 -2,-2 Z" fill="#FFFFFF" transform="rotate(45)"/>
+  </g>
+  <g fill="#F3D9A4">
+    <circle cx="566" cy="372" r="2.5"/><circle cx="636" cy="366" r="2"/><circle cx="586" cy="350" r="1.8"/>
+    <circle cx="618" cy="346" r="2.4"/><circle cx="602" cy="334" r="1.6"/>
+  </g>
+
+  <!-- vaso de agua con limón -->
+  <g transform="translate(905,550)">
+    <path d="M-44,-150 L-36,0 L36,0 L44,-150 Z" fill="#FFFFFF" fill-opacity="0.12" stroke="#FFFFFF" stroke-opacity="0.85" stroke-width="2.2"/>
+    <path d="M-41,-104 L-36,0 L36,0 L41,-104 Z" fill="url(#water)"/>
+    <ellipse cx="0" cy="-104" rx="41" ry="5" fill="#E6F1F9" opacity="0.9"/>
+    <!-- hielos -->
+    <rect x="-22" y="-92" width="22" height="22" rx="4" fill="#FFFFFF" fill-opacity="0.45" transform="rotate(-12 -11 -81)"/>
+    <rect x="4" y="-74" width="20" height="20" rx="4" fill="#FFFFFF" fill-opacity="0.4" transform="rotate(10 14 -64)"/>
+    <!-- rodaja de limón -->
+    <g transform="translate(34,-148)">
+      <circle r="20" fill="#F3E08A" stroke="#E2C65A" stroke-width="3"/>
+      <g stroke="#FFFBE6" stroke-width="1.6">
+        <path d="M0,-16 L0,16"/><path d="M-16,0 L16,0"/><path d="M-11,-11 L11,11"/><path d="M-11,11 L11,-11"/>
+      </g>
+    </g>
+    <path d="M-34,-140 L-28,-12" stroke="#FFFFFF" stroke-opacity="0.6" stroke-width="4" stroke-linecap="round" filter="url(#soft)"/>
+    <g fill="#FFFFFF" opacity="0.7">
+      <circle cx="-10" cy="-30" r="2"/><circle cx="12" cy="-20" r="1.6"/><circle cx="-4" cy="-50" r="1.4"/>
+    </g>
+  </g>
+
+  <!-- azúcar: galletas / buñuelos -->
+  <g transform="translate(300,560)">
+    <ellipse cx="0" cy="8" rx="80" ry="14" fill="#1D2E4A" opacity="0.12" filter="url(#blur3)"/>
+    <ellipse cx="0" cy="0" rx="78" ry="16" fill="#FFFFFF" stroke="#E6D6CF" stroke-width="2"/>
+    <circle cx="-26" cy="-14" r="22" fill="#D9A15E"/>
+    <circle cx="-30" cy="-20" r="8" fill="#E8BC80" opacity="0.8"/>
+    <circle cx="16" cy="-16" r="24" fill="#CF9551"/>
+    <circle cx="10" cy="-24" r="9" fill="#E2B271" opacity="0.8"/>
+    <circle cx="-4" cy="-36" r="20" fill="#D9A15E"/>
+    <circle cx="-9" cy="-42" r="7" fill="#EBC58E" opacity="0.8"/>
+    <g fill="#FFFFFF" opacity="0.9">
+      <circle cx="-20" cy="-8" r="1.4"/><circle cx="22" cy="-10" r="1.4"/><circle cx="2" cy="-30" r="1.4"/>
+      <circle cx="-34" cy="-12" r="1.2"/><circle cx="26" cy="-22" r="1.2"/><circle cx="-6" cy="-44" r="1.2"/>
+    </g>
+  </g>
 </svg>
