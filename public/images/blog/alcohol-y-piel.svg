@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="Alcohol y piel: copas de celebración, luna de trasnocho y vaso de agua">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F7F0F0"/>
+      <stop offset="50%" stop-color="#FAFAF9"/>
+      <stop offset="100%" stop-color="#EFF3F8"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="20%" r="60%">
+      <stop offset="0%" stop-color="#1D2E4A" stop-opacity="0.07"/>
+      <stop offset="65%" stop-color="#1D2E4A" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <rect width="1200" height="675" fill="url(#glow)"/>
+
+  <!-- ícono: dos copas brindando, luna y vaso de agua -->
+  <g transform="translate(600,300)" fill="none" stroke="#1D2E4A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <!-- copa izquierda -->
+    <g transform="rotate(-12 -60 0)">
+      <path d="M-88,-70 L-32,-70 C-32,-30 -44,-10 -60,-6 C-76,-10 -88,-30 -88,-70 Z"/>
+      <path d="M-84,-48 L-36,-48" stroke="#C4827A"/>
+      <path d="M-60,-6 L-60,60"/>
+      <path d="M-80,60 L-40,60"/>
+    </g>
+    <!-- copa derecha -->
+    <g transform="rotate(12 0 0)">
+      <path d="M-28,-70 L28,-70 C28,-30 16,-10 0,-6 C-16,-10 -28,-30 -28,-70 Z"/>
+      <path d="M-24,-48 L24,-48" stroke="#C4827A"/>
+      <path d="M0,-6 L0,60"/>
+      <path d="M-20,60 L20,60"/>
+    </g>
+    <!-- destellos del brindis -->
+    <path d="M-34,-100 L-34,-86 M-41,-93 L-27,-93" stroke="#B8966C"/>
+    <!-- luna (trasnocho) -->
+    <path d="M-150,-96 A26,26 0 1,0 -122,-124 A20,20 0 1,1 -150,-96 Z" stroke="#B8966C"/>
+    <!-- vaso de agua -->
+    <path d="M70,-30 L76,60 L114,60 L120,-30 Z"/>
+    <path d="M73,0 C86,-6 104,6 117,0" stroke="#7FA3C4"/>
+    <path d="M95,-56 C88,-46 88,-40 95,-36 C102,-40 102,-46 95,-56 Z" stroke="#7FA3C4"/>
+  </g>
+
+  <!-- línea dorada -->
+  <rect x="574" y="410" width="52" height="1.5" fill="#B8966C"/>
+</svg>
