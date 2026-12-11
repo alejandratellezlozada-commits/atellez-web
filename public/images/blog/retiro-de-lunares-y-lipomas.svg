@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="Retiro de lunares: dermatoscopio examinando un lunar en la piel, junto a una cicatriz fina y una curita">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F7EEEA"/>
+      <stop offset="100%" stop-color="#EBD8D0"/>
+    </linearGradient>
+    <radialGradient id="skin" cx="45%" cy="40%" r="75%">
+      <stop offset="0%" stop-color="#F3D3BF"/>
+      <stop offset="60%" stop-color="#E8BFA6"/>
+      <stop offset="100%" stop-color="#D9A88E"/>
+    </radialGradient>
+    <radialGradient id="skinZoom" cx="45%" cy="40%" r="70%">
+      <stop offset="0%" stop-color="#F6DCCB"/>
+      <stop offset="100%" stop-color="#E4B49A"/>
+    </radialGradient>
+    <radialGradient id="mole" cx="40%" cy="38%" r="65%">
+      <stop offset="0%" stop-color="#8A5A45"/>
+      <stop offset="70%" stop-color="#5E3A2C"/>
+      <stop offset="100%" stop-color="#4A2C21"/>
+    </radialGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#5A6478"/>
+      <stop offset="50%" stop-color="#2E3646"/>
+      <stop offset="100%" stop-color="#1D2330"/>
+    </linearGradient>
+    <linearGradient id="handle" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#2A3140"/>
+      <stop offset="45%" stop-color="#4B556A"/>
+      <stop offset="100%" stop-color="#232A37"/>
+    </linearGradient>
+    <radialGradient id="lensGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="70%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.35"/>
+    </radialGradient>
+    <linearGradient id="band" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F1D6C2"/>
+      <stop offset="100%" stop-color="#DDB79D"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#6B4436" flood-opacity="0.25"/>
+    </filter>
+    <filter id="soft" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="1.4"/></filter>
+    <clipPath id="lensClip"><circle cx="455" cy="330" r="150"/></clipPath>
+    <clipPath id="skinClip"><rect x="90" y="110" width="1020" height="455" rx="48"/></clipPath>
+  </defs>
+
+  <!-- fondo -->
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <g opacity="0.5">
+    <circle cx="1100" cy="70" r="120" fill="#E9CFC6"/>
+    <circle cx="80" cy="640" r="140" fill="#E9CFC6"/>
+  </g>
+
+  <!-- piel -->
+  <g filter="url(#shadow)">
+    <rect x="90" y="110" width="1020" height="455" rx="48" fill="url(#skin)"/>
+  </g>
+  <g clip-path="url(#skinClip)" opacity="0.18" stroke="#A8735C" stroke-width="1.4" fill="none">
+    <path d="M90,180 Q400,150 700,190 T1110,170"/>
+    <path d="M90,260 Q380,235 690,270 T1110,250"/>
+    <path d="M90,350 Q400,320 720,360 T1110,335"/>
+    <path d="M90,440 Q380,415 700,450 T1110,430"/>
+    <path d="M90,520 Q400,495 710,530 T1110,505"/>
+  </g>
+  <!-- poros -->
+  <g fill="#B98068" opacity="0.25">
+    <circle cx="180" cy="200" r="2"/><circle cx="260" cy="480" r="2"/><circle cx="700" cy="150" r="2"/>
+    <circle cx="760" cy="520" r="2"/><circle cx="1040" cy="200" r="2"/><circle cx="980" cy="470" r="2"/>
+    <circle cx="640" cy="420" r="2"/><circle cx="870" cy="160" r="2"/><circle cx="160" cy="400" r="2"/>
+  </g>
+  <!-- lunares pequeños -->
+  <g fill="url(#mole)">
+    <ellipse cx="215" cy="215" rx="7" ry="6" opacity="0.8"/>
+    <ellipse cx="660" cy="500" rx="6" ry="5.5" opacity="0.75"/>
+    <ellipse cx="1050" cy="430" rx="5" ry="4.5" opacity="0.7"/>
+  </g>
+
+  <!-- cicatriz fina con puntos -->
+  <g transform="translate(860,250) rotate(-18)">
+    <path d="M-120,0 Q0,-6 120,0" stroke="#C98C7B" stroke-width="4" fill="none" stroke-linecap="round" opacity="0.85"/>
+    <path d="M-120,0 Q0,-6 120,0" stroke="#F1C2B4" stroke-width="1.5" fill="none" stroke-linecap="round" opacity="0.9"/>
+    <g stroke="#2E3A55" stroke-width="3" stroke-linecap="round">
+      <line x1="-90" y1="-14" x2="-84" y2="12"/>
+      <line x1="-45" y1="-16" x2="-39" y2="11"/>
+      <line x1="0" y1="-17" x2="6" y2="10"/>
+      <line x1="45" y1="-16" x2="51" y2="11"/>
+      <line x1="90" y1="-14" x2="96" y2="12"/>
+    </g>
+  </g>
+
+  <!-- curita -->
+  <g transform="translate(880,440) rotate(14)" filter="url(#shadow)">
+    <rect x="-130" y="-34" width="260" height="68" rx="34" fill="url(#band)"/>
+    <rect x="-46" y="-26" width="92" height="52" rx="10" fill="#FBF3EE"/>
+    <g fill="#C9A189" opacity="0.6">
+      <circle cx="-95" cy="-12" r="3"/><circle cx="-80" cy="8" r="3"/><circle cx="-105" cy="10" r="3"/>
+      <circle cx="95" cy="-12" r="3"/><circle cx="80" cy="8" r="3"/><circle cx="105" cy="10" r="3"/>
+    </g>
+  </g>
+
+  <!-- dermatoscopio: mango -->
+  <g filter="url(#shadow)">
+    <g transform="translate(455,330) rotate(38)">
+      <rect x="-30" y="150" width="60" height="70" rx="10" fill="url(#metal)"/>
+      <rect x="-24" y="216" width="48" height="190" rx="22" fill="url(#handle)"/>
+      <g stroke="#1A202B" stroke-width="2" opacity="0.6">
+        <line x1="-18" y1="250" x2="18" y2="250"/><line x1="-18" y1="262" x2="18" y2="262"/>
+        <line x1="-18" y1="274" x2="18" y2="274"/><line x1="-18" y1="286" x2="18" y2="286"/>
+      </g>
+      <circle cx="0" cy="180" r="6" fill="#C4827A"/>
+    </g>
+    <!-- aro -->
+    <circle cx="455" cy="330" r="168" fill="url(#metal)"/>
+  </g>
+
+  <!-- vista aumentada dentro del lente -->
+  <g clip-path="url(#lensClip)">
+    <rect x="300" y="175" width="310" height="310" fill="url(#skinZoom)"/>
+    <g stroke="#B5785F" stroke-width="2" fill="none" opacity="0.3">
+      <path d="M300,240 Q450,215 610,250"/>
+      <path d="M300,300 Q450,280 610,310"/>
+      <path d="M300,370 Q450,350 610,385"/>
+      <path d="M300,430 Q450,410 610,445"/>
+    </g>
+    <!-- lunar: red pigmentada regular -->
+    <ellipse cx="458" cy="332" rx="74" ry="66" fill="url(#mole)"/>
+    <ellipse cx="458" cy="332" rx="80" ry="72" fill="none" stroke="#8A5A45" stroke-width="10" opacity="0.25" filter="url(#soft)"/>
+    <g fill="#3B2119" opacity="0.35">
+      <circle cx="430" cy="320" r="4"/><circle cx="452" cy="306" r="3.5"/><circle cx="478" cy="318" r="4"/>
+      <circle cx="498" cy="340" r="3.5"/><circle cx="470" cy="356" r="4"/><circle cx="440" cy="350" r="3.5"/>
+      <circle cx="418" cy="338" r="3"/><circle cx="460" cy="334" r="3"/><circle cx="486" cy="372" r="3"/>
+      <circle cx="424" cy="364" r="3"/><circle cx="508" cy="314" r="3"/><circle cx="446" cy="284" r="3"/>
+    </g>
+    <ellipse cx="432" cy="305" rx="22" ry="14" fill="#B08070" opacity="0.35" filter="url(#soft)"/>
+    <rect x="300" y="175" width="310" height="310" fill="url(#lensGlow)"/>
+    <path d="M345,250 A140,140 0 0 1 430,190" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.35"/>
+  </g>
+  <circle cx="455" cy="330" r="150" fill="none" stroke="#9AA3B5" stroke-width="3" opacity="0.7"/>
+  <circle cx="455" cy="330" r="158" fill="none" stroke="#C4827A" stroke-width="4"/>
+</svg>
