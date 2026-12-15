@@ -7,6 +7,8 @@ export interface PostMeta {
   title: string;
   description: string;
   date: string;
+  /** Optional last-updated date (frontmatter "updated"); used for dateModified. */
+  updated?: string;
   category: string;
   readingTime: number;
   author: string;
@@ -64,6 +66,7 @@ export function getPost(
     title: data.title ?? "",
     description: data.description ?? "",
     date: data.date ? new Date(data.date).toISOString() : new Date().toISOString(),
+    updated: data.updated ? new Date(data.updated).toISOString() : undefined,
     category: data.category ?? "general",
     readingTime: calcReadingTime(content),
     author: data.author ?? "Dra. Alejandra Téllez",

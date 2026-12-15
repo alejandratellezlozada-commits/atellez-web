@@ -32,7 +32,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!service) return { title: "Service not found" };
 
   return {
-    title: `${service.title} in Bogotá — Dr. Alejandra Téllez`,
+    title: `${service.title} in Bogotá`,
     description: service.shortDescription,
     keywords: service.keywords,
     alternates: alternatesFor(`/servicios/${slug}`, "en"),

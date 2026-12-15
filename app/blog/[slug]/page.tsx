@@ -48,7 +48,7 @@ export default async function BlogPostPage({ params }: Props) {
     description: post.description,
     url: `https://alejandratellezderma.com/blog/${slug}`,
     datePublished: post.date,
-    dateModified: post.date,
+    dateModified: post.updated ?? post.date,
     author: {
       "@type": "Physician",
       name: "Dra. Alejandra Téllez",
