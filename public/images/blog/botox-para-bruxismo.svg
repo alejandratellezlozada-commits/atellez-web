@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="Botox para bruxismo: persona dormida apretando la mandíbula, con los músculos maseteros resaltados, bajo la luna">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#12203A"/>
+      <stop offset="60%" stop-color="#1D2E4A"/>
+      <stop offset="100%" stop-color="#2E3A55"/>
+    </linearGradient>
+    <radialGradient id="moonglow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F7F0E6" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#F7F0E6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="pillow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F7F0E6"/>
+      <stop offset="100%" stop-color="#D4B896"/>
+    </linearGradient>
+    <linearGradient id="sheet" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#D9A9A4"/>
+      <stop offset="100%" stop-color="#A36860"/>
+    </linearGradient>
+    <radialGradient id="skin" cx="45%" cy="38%" r="70%">
+      <stop offset="0%" stop-color="#F3D3BF"/>
+      <stop offset="70%" stop-color="#E4B49A"/>
+      <stop offset="100%" stop-color="#D19E84"/>
+    </radialGradient>
+    <radialGradient id="muscle" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#C4827A" stop-opacity="0.95"/>
+      <stop offset="60%" stop-color="#C4827A" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#C4827A" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="hair" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#4A2E25"/>
+      <stop offset="100%" stop-color="#2B1A15"/>
+    </linearGradient>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="12" stdDeviation="16" flood-color="#0B1629" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="675" fill="url(#sky)"/>
+
+  <!-- estrellas -->
+  <g fill="#F7F0E6">
+    <circle cx="120" cy="90" r="2" opacity="0.8"/><circle cx="260" cy="160" r="1.5" opacity="0.6"/>
+    <circle cx="390" cy="70" r="2" opacity="0.7"/><circle cx="520" cy="130" r="1.3" opacity="0.5"/>
+    <circle cx="700" cy="60" r="1.8" opacity="0.7"/><circle cx="820" cy="150" r="1.4" opacity="0.5"/>
+    <circle cx="1120" cy="230" r="1.8" opacity="0.6"/><circle cx="60" cy="250" r="1.5" opacity="0.5"/>
+    <circle cx="640" cy="200" r="1.2" opacity="0.4"/><circle cx="1060" cy="60" r="1.5" opacity="0.6"/>
+  </g>
+
+  <!-- luna -->
+  <circle cx="960" cy="140" r="120" fill="url(#moonglow)"/>
+  <path d="M960,80 A60,60 0 1 0 1010,175 A48,48 0 1 1 960,80 Z" fill="#F7F0E6"/>
+
+  <!-- zzz -->
+  <g font-family="Georgia, 'Times New Roman', serif" fill="#D4B896">
+    <text x="780" y="250" font-size="40" opacity="0.9">z</text>
+    <text x="815" y="212" font-size="30" opacity="0.7">z</text>
+    <text x="842" y="182" font-size="22" opacity="0.5">z</text>
+  </g>
+
+  <!-- almohada -->
+  <g filter="url(#shadow)">
+    <path d="M250,420 Q240,330 330,318 L870,318 Q960,330 950,420 Q960,500 870,512 L330,512 Q240,500 250,420 Z" fill="url(#pillow)"/>
+  </g>
+
+  <!-- cabeza (de frente, recostada) -->
+  <g filter="url(#shadow)">
+    <!-- pelo detrás -->
+    <path d="M430,300 Q450,180 600,175 Q750,180 770,300 Q800,420 790,540 L410,540 Q400,420 430,300 Z" fill="url(#hair)"/>
+    <!-- cara -->
+    <path d="M478,300 Q482,215 600,212 Q718,215 722,300 Q726,380 690,432 Q650,486 600,490 Q550,486 510,432 Q474,380 478,300 Z" fill="url(#skin)"/>
+    <!-- flequillo -->
+    <path d="M470,290 Q500,205 600,200 Q700,205 732,290 Q690,240 640,236 Q600,262 540,246 Q500,256 470,290 Z" fill="url(#hair)"/>
+  </g>
+
+  <!-- maseteros resaltados -->
+  <ellipse cx="520" cy="402" rx="40" ry="52" fill="url(#muscle)" filter="url(#blur)"/>
+  <ellipse cx="680" cy="402" rx="40" ry="52" fill="url(#muscle)" filter="url(#blur)"/>
+
+  <!-- ojos cerrados y cejas tensas -->
+  <g fill="none" stroke="#4A2E25" stroke-linecap="round">
+    <path d="M538,322 Q558,334 578,322" stroke-width="4"/>
+    <path d="M622,322 Q642,334 662,322" stroke-width="4"/>
+    <path d="M532,296 Q556,284 582,294" stroke-width="5"/>
+    <path d="M618,294 Q644,284 668,296" stroke-width="5"/>
+  </g>
+  <!-- nariz -->
+  <path d="M600,334 Q594,368 604,380" fill="none" stroke="#B98068" stroke-width="3" stroke-linecap="round"/>
+  <!-- boca apretada -->
+  <path d="M572,420 L628,420" stroke="#A36860" stroke-width="5" stroke-linecap="round"/>
+
+  <!-- marcas de tensión -->
+  <g fill="none" stroke="#C4827A" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M452,382 L438,394 L452,406 L438,418"/>
+    <path d="M748,382 L762,394 L748,406 L762,418"/>
+  </g>
+
+  <!-- sábana -->
+  <path d="M0,560 Q300,470 600,500 Q900,530 1200,470 L1200,675 L0,675 Z" fill="url(#sheet)"/>
+  <path d="M0,560 Q300,470 600,500 Q900,530 1200,470" fill="none" stroke="#F7F0E6" stroke-width="3" opacity="0.5"/>
+</svg>
