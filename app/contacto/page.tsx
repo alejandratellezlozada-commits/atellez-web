@@ -26,9 +26,11 @@ export default function ContactoPage() {
       postalCode: "110111",
       addressCountry: "CO",
     },
-    geo: { "@type": "GeoCoordinates", latitude: 4.6977, longitude: -74.0482 },
+    geo: { "@type": "GeoCoordinates", latitude: 4.6847403, longitude: -74.0526086 },
     openingHoursSpecification: [
-      { "@type": "OpeningHoursSpecification", dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], opens: "08:00", closes: "18:00" },
+      { "@type": "OpeningHoursSpecification", dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday"], opens: "08:00", closes: "16:30" },
+      { "@type": "OpeningHoursSpecification", dayOfWeek: "Friday", opens: "08:00", closes: "14:00" },
+      { "@type": "OpeningHoursSpecification", dayOfWeek: "Saturday", opens: "08:00", closes: "13:00" },
     ],
     sameAs: [
       "https://www.doctoralia.co/alejandra-tellez/dermatologo/bogota",
@@ -213,7 +215,7 @@ export default function ContactoPage() {
                   flex: 1,
                 }}
               >
-                Escríbenos directamente. Te responderemos en horario de atención (lunes a viernes, 8am–6pm).
+                Escríbenos directamente. Te responderemos en horario de atención (lunes a jueves 8am–4:30pm, viernes 8am–2pm, sábados 8am–1pm).
               </p>
               <a
                 href="https://wa.me/573147444537?text=Hola%20Dra.%20Alejandra%2C%20me%20gustar%C3%ADa%20obtener%20informaci%C3%B3n%20sobre%20sus%20servicios."
@@ -373,7 +375,7 @@ export default function ContactoPage() {
                   },
                   {
                     label: "Horario",
-                    content: "Lunes a viernes: 8:00 am – 6:00 pm\nSábados: 8:00 am – 1:00 pm",
+                    content: "Lunes a jueves: 8:00 am – 4:30 pm\nViernes: 8:00 am – 2:00 pm\nSábados: 8:00 am – 1:00 pm",
                     icon: <svg style={{ width: "16px", height: "16px" }} fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}><path strokeLinecap="round" strokeLinejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>,
                   },
                   {

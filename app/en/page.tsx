@@ -1818,7 +1818,9 @@ export default function HomePage() {
                       Hours
                     </div>
                     <div style={{ fontSize: "0.9375rem", color: "var(--color-text-secondary)", lineHeight: 1.7 }}>
-                      Monday to Friday: 8:00 am – 6:00 pm
+                      Monday to Thursday: 8:00 am – 4:30 pm
+                      <br />
+                      Friday: 8:00 am – 2:00 pm
                       <br />
                       Saturdays: 8:00 am – 1:00 pm
                     </div>
