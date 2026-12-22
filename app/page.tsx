@@ -8,7 +8,7 @@ import MapEmbed from "@/components/MapEmbed";
 export const metadata: Metadata = {
   title: "Dra. Alejandra Téllez — Dermatóloga en Bogotá",
   description:
-    "Dermatóloga clínica y estética en Bogotá con más de 8 años de experiencia. Acné, alopecia, botox, láser CO2, peeling y más. 531 reseñas con 5 estrellas. Agenda tu cita.",
+    "Dermatóloga clínica y estética en Bogotá con más de 9 años de experiencia. Acné, alopecia, botox, láser CO2, peeling y más. 531 reseñas con 5 estrellas. Agenda tu cita.",
   alternates: alternatesFor("/", "es"),
 };
 
@@ -72,7 +72,7 @@ const featuredServices = [
 const stats = [
   { value: "531+", label: "Reseñas verificadas" },
   { value: "5★", label: "Calificación Doctoralia" },
-  { value: "8+", label: "Años de experiencia" },
+  { value: "9+", label: "Años de experiencia" },
   { value: "100%", label: "Atención personalizada" },
 ];
 
@@ -119,6 +119,7 @@ const credentials = [
   { label: "Vocera Abbott — Ácido Hialurónico", type: "Embajadora" },
   { label: "Embajadora Nacional Fagron", type: "Embajadora" },
   { label: "AsoColDerma", type: "Miembro" },
+  { label: "EADV — European Academy of Dermatology and Venereology", type: "Miembro" },
 ];
 
 const faqItems = [
@@ -318,7 +319,7 @@ export default function HomePage() {
                   maxWidth: "460px",
                 }}
               >
-                Médica dermatóloga con más de 8 años de experiencia en Bogotá.
+                Médica dermatóloga con más de 9 años de experiencia en Bogotá.
                 Especialista en dermatología clínica y estética. Formación en
                 Colombia, Estados Unidos, Corea del Sur y Argentina.
               </p>
@@ -855,7 +856,7 @@ export default function HomePage() {
                   {/* Puntos de confianza */}
                   <div style={{ display: "flex", flexDirection: "column", gap: "0.875rem", marginBottom: "2.5rem" }}>
                     {[
-                      "Más de 8 años en dermatología clínica y estética",
+                      "Más de 9 años en dermatología clínica y estética",
                       "Vocera oficial de Abbott para ácido hialurónico",
                       "Conferencista en congresos nacionales e internacionales",
                     ].map((item) => (
@@ -1023,6 +1024,17 @@ export default function HomePage() {
                 icon: (
                   <svg width="28" height="28" viewBox="0 0 40 40" fill="none">
                     <path d="M20 4l4.5 9.5 10.5 1.5-7.5 7.5 1.5 10.5L20 28l-9 5 1.5-10.5L5 15l10.5-1.5z" stroke="currentColor" strokeWidth="1.5" strokeLinejoin="round" />
+                  </svg>
+                ),
+              },
+              {
+                name: "EADV",
+                sub: "Miembro Internacional",
+                icon: (
+                  <svg width="28" height="28" viewBox="0 0 40 40" fill="none">
+                    <circle cx="20" cy="20" r="19" stroke="currentColor" strokeWidth="1.5" />
+                    <ellipse cx="20" cy="20" rx="8" ry="19" stroke="currentColor" strokeWidth="1.5" />
+                    <path d="M1 20h38" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" />
                   </svg>
                 ),
               },

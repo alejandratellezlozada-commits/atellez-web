@@ -11,7 +11,7 @@ export const metadata: Metadata = {
     template: "%s | Dr. Alejandra Téllez — Dermatologist in Bogotá",
   },
   description:
-    "Clinical and aesthetic dermatologist in Bogotá, Colombia, with over 8 years of experience. Specialist in acne, hair loss, Botox, CO2 laser and aesthetic treatments. English-speaking care. Book on Doctoralia.",
+    "Clinical and aesthetic dermatologist in Bogotá, Colombia, with over 9 years of experience. Specialist in acne, hair loss, Botox, CO2 laser and aesthetic treatments. English-speaking care. Book on Doctoralia.",
   keywords: [
     "dermatologist bogota",
     "english speaking dermatologist bogota",

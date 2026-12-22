@@ -8,7 +8,7 @@ import { alternatesFor, blogCategoryLabel } from "@/lib/i18n";
 export const metadata: Metadata = {
   title: { absolute: "Dr. Alejandra Téllez — Dermatologist in Bogotá, Colombia" },
   description:
-    "Clinical and aesthetic dermatologist in Bogotá, Colombia, with over 8 years of experience. Acne, hair loss, Botox, CO2 laser, peels and more. 531 five-star reviews. Book your appointment.",
+    "Clinical and aesthetic dermatologist in Bogotá, Colombia, with over 9 years of experience. Acne, hair loss, Botox, CO2 laser, peels and more. 531 five-star reviews. Book your appointment.",
   alternates: alternatesFor("/", "en"),
 };
 
@@ -72,7 +72,7 @@ const featuredServices = [
 const stats = [
   { value: "531+", label: "Verified reviews" },
   { value: "5★", label: "Doctoralia rating" },
-  { value: "8+", label: "Years of experience" },
+  { value: "9+", label: "Years of experience" },
   { value: "100%", label: "Personalized care" },
 ];
 
@@ -119,6 +119,7 @@ const credentials = [
   { label: "Abbott Spokesperson — Hyaluronic Acid", type: "Ambassador" },
   { label: "Fagron National Ambassador", type: "Ambassador" },
   { label: "AsoColDerma", type: "Member" },
+  { label: "EADV — European Academy of Dermatology and Venereology", type: "Member" },
 ];
 
 const faqItems = [
@@ -318,7 +319,7 @@ export default function HomePage() {
                   maxWidth: "460px",
                 }}
               >
-                Board-certified dermatologist with over 8 years of experience in Bogotá. Specialist in clinical and aesthetic dermatology. Trained in Colombia, the United States, South Korea and Argentina.
+                Board-certified dermatologist with over 9 years of experience in Bogotá. Specialist in clinical and aesthetic dermatology. Trained in Colombia, the United States, South Korea and Argentina.
               </p>
 
               {/* CTAs */}
@@ -848,7 +849,7 @@ export default function HomePage() {
                   {/* Puntos de confianza */}
                   <div style={{ display: "flex", flexDirection: "column", gap: "0.875rem", marginBottom: "2.5rem" }}>
                     {[
-                      "Over 8 years in clinical and aesthetic dermatology",
+                      "Over 9 years in clinical and aesthetic dermatology",
                       "Abbott's official spokesperson for hyaluronic acid",
                       "Speaker at national and international conferences",
                     ].map((item) => (
@@ -1016,6 +1017,17 @@ export default function HomePage() {
                 icon: (
                   <svg width="28" height="28" viewBox="0 0 40 40" fill="none">
                     <path d="M20 4l4.5 9.5 10.5 1.5-7.5 7.5 1.5 10.5L20 28l-9 5 1.5-10.5L5 15l10.5-1.5z" stroke="currentColor" strokeWidth="1.5" strokeLinejoin="round" />
+                  </svg>
+                ),
+              },
+              {
+                name: "EADV",
+                sub: "International Member",
+                icon: (
+                  <svg width="28" height="28" viewBox="0 0 40 40" fill="none">
+                    <circle cx="20" cy="20" r="19" stroke="currentColor" strokeWidth="1.5" />
+                    <ellipse cx="20" cy="20" rx="8" ry="19" stroke="currentColor" strokeWidth="1.5" />
+                    <path d="M1 20h38" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" />
                   </svg>
                 ),
               },

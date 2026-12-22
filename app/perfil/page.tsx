@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Perfil — Dra. Alejandra Téllez, Dermatóloga Bogotá",
     description:
-      "Formación nacional e internacional. Especialista en dermatología clínica y estética con más de 8 años de experiencia en Bogotá.",
+      "Formación nacional e internacional. Especialista en dermatología clínica y estética con más de 9 años de experiencia en Bogotá.",
     url: "https://alejandratellezderma.com/perfil",
   },
 };
@@ -179,7 +179,7 @@ export default function PerfilPage() {
                   fontSize: "0.9375rem",
                 }}
               >
-                La Dra. Alejandra Téllez es médica dermatóloga con más de 8 años de experiencia clínica
+                La Dra. Alejandra Téllez es médica dermatóloga con más de 9 años de experiencia clínica
                 y estética en Bogotá. Su formación incluye centros de excelencia en Colombia, Argentina,
                 Estados Unidos y Corea del Sur, lo que le permite ofrecer tratamientos de vanguardia con los
                 más altos estándares internacionales. Es speaker nacional e internacional y ha sido
@@ -200,7 +200,7 @@ export default function PerfilPage() {
               </p>
 
               <div style={{ display: "flex", flexWrap: "wrap", gap: "0.625rem", marginBottom: "2rem" }}>
-                {["8+ años de experiencia", "Español & Inglés", "Clínica & Estética", "Bogotá"].map((tag) => (
+                {["9+ años de experiencia", "Español & Inglés", "Clínica & Estética", "Bogotá"].map((tag) => (
                   <span
                     key={tag}
                     style={{

@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "About — Dr. Alejandra Téllez, Dermatologist in Bogotá",
     description:
-      "National and international training. Specialist in clinical and aesthetic dermatology with over 8 years of experience in Bogotá.",
+      "National and international training. Specialist in clinical and aesthetic dermatology with over 9 years of experience in Bogotá.",
     url: "https://alejandratellezderma.com/en/about",
   },
 };
@@ -179,7 +179,7 @@ export default function PerfilPage() {
                   fontSize: "0.9375rem",
                 }}
               >
-                Dr. Alejandra Téllez is a board-certified dermatologist with over 8 years of clinical and aesthetic experience in Bogotá. Her training includes centers of excellence in Colombia, Argentina, the United States and South Korea, allowing her to offer cutting-edge treatments to the highest international standards. She is a national and international speaker and has been interviewed by media outlets such as Citytv, Canal Capital, Claro TV, Caracol Radio, RCN Radio and Vibra Bogotá.
+                Dr. Alejandra Téllez is a board-certified dermatologist with over 9 years of clinical and aesthetic experience in Bogotá. Her training includes centers of excellence in Colombia, Argentina, the United States and South Korea, allowing her to offer cutting-edge treatments to the highest international standards. She is a national and international speaker and has been interviewed by media outlets such as Citytv, Canal Capital, Claro TV, Caracol Radio, RCN Radio and Vibra Bogotá.
               </p>
               <p
                 style={{
@@ -193,7 +193,7 @@ export default function PerfilPage() {
               </p>
 
               <div style={{ display: "flex", flexWrap: "wrap", gap: "0.625rem", marginBottom: "2rem" }}>
-                {["8+ years of experience", "Spanish & English", "Clinical & Aesthetic", "Bogotá"].map((tag) => (
+                {["9+ years of experience", "Spanish & English", "Clinical & Aesthetic", "Bogotá"].map((tag) => (
                   <span
                     key={tag}
                     style={{

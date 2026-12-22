@@ -29,7 +29,7 @@ export const metadata: Metadata = {
     template: "%s | Dra. Alejandra Téllez — Dermatóloga en Bogotá",
   },
   description:
-    "Dermatóloga clínica y estética en Bogotá con más de 8 años de experiencia. Especialista en acné, alopecia, botox, láser CO2 y tratamientos estéticos. Agenda tu cita en Doctoralia.",
+    "Dermatóloga clínica y estética en Bogotá con más de 9 años de experiencia. Especialista en acné, alopecia, botox, láser CO2 y tratamientos estéticos. Agenda tu cita en Doctoralia.",
   keywords: [
     "dermatóloga bogotá",
     "dermatologa bogota",
@@ -84,7 +84,7 @@ const schemaOrg = {
       url: "https://alejandratellezderma.com",
       image: "https://alejandratellezderma.com/images/dra-alejandra-tellez.webp",
       description:
-        "Médica dermatóloga con más de 8 años de experiencia en Bogotá, Colombia. Especialista en dermatología clínica y estética.",
+        "Médica dermatóloga con más de 9 años de experiencia en Bogotá, Colombia. Especialista en dermatología clínica y estética.",
       medicalSpecialty: "Dermatology",
       hasCredential: "Médica Dermatóloga — Matrícula 1030537845",
       knowsLanguage: ["es", "en"],
@@ -95,10 +95,16 @@ const schemaOrg = {
         { "@type": "CollegeOrUniversity", name: "Tulane University" },
         { "@type": "CollegeOrUniversity", name: "Hospital Italiano de Buenos Aires" },
       ],
-      memberOf: {
-        "@type": "MedicalOrganization",
-        name: "Asociación Colombiana de Dermatología (AsoColDerma)",
-      },
+      memberOf: [
+        {
+          "@type": "MedicalOrganization",
+          name: "Asociación Colombiana de Dermatología (AsoColDerma)",
+        },
+        {
+          "@type": "MedicalOrganization",
+          name: "European Academy of Dermatology and Venereology (EADV)",
+        },
+      ],
       practicesAt: {
         "@type": "MedicalClinic",
         "@id": "https://alejandratellezderma.com/#clinic",
