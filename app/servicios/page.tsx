@@ -24,6 +24,7 @@ const serviceVisuals: Record<string, { image: string; position: string; tag: str
   "cosmelan":               { image: "/images/servicios/cosmelan.webp",              position: "center 40%", tag: "Estética",   benefit: "Sin Manchas" },
   "meline":                 { image: "/images/servicios/meline.webp",                position: "center 40%", tag: "Estética",   benefit: "Menos Manchas" },
   "sculptra":               { image: "/images/servicios/acido-hialuronico.webp",     position: "center 35%", tag: "Estética",   benefit: "Colágeno" },
+  "juvelook":               { image: "/images/servicios/juvelook.webp",              position: "center",     tag: "Estética",   benefit: "Textura y Firmeza" },
 };
 
 const categories = [

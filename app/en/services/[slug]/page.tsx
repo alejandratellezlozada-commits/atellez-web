@@ -20,6 +20,7 @@ const serviceImages: Record<string, { src: string; position: string }> = {
   "cosmelan":              { src: "/images/servicios/peeling-quimico.webp",        position: "center 40%" },
   "meline":                { src: "/images/servicios/meline.webp",                position: "center 40%" },
   "sculptra":              { src: "/images/servicios/acido-hialuronico.webp",      position: "center 35%" },
+  "juvelook":              { src: "/images/servicios/juvelook.webp",              position: "center" },
 };
 
 export async function generateStaticParams() {
