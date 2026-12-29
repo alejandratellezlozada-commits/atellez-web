@@ -173,7 +173,7 @@ const treatments: Treatment[] = [
       "Apply the repairing cream you were given every 4 to 6 hours.",
       "Avoid direct sun for 4 to 6 weeks and use SPF 50+ sunscreen from the day you are told to start.",
       "Do not wear makeup until all the scabs have fallen off, or use retinol, acids or exfoliants until approved.",
-      "Avoid intense exercise, saunas and pools for the first 3 days.",
+      "Avoid intense exercise for the first 3 days, and saunas and pools until all the scabs have fallen off.",
       "Attend your follow-up visit at 7-10 days.",
       "Contact us right away if you have increasing pain, pus, fever, blisters or redness that gets worse.",
     ],

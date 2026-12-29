@@ -173,7 +173,7 @@ const treatments: Treatment[] = [
       "Aplicar la crema reparadora indicada cada 4 a 6 horas.",
       "Evitar el sol directo de 4 a 6 semanas y usar protector solar FPS 50+ desde que se le indique.",
       "No usar maquillaje hasta que caigan todas las costras, ni retinol, ácidos o exfoliantes hasta tener autorización.",
-      "Evitar ejercicio intenso, sauna y piscina los primeros 3 días.",
+      "Evitar el ejercicio intenso los primeros 3 días, y el sauna y la piscina hasta que caigan todas las costras.",
       "Asistir al control a los 7-10 días.",
       "Escribir de inmediato si hay dolor que aumenta, pus, fiebre, ampollas o enrojecimiento que empeora.",
     ],
