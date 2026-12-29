@@ -158,7 +158,7 @@ const treatments: Treatment[] = [
     name: "Láser CO2 Fraccionado",
     subtitle: "Renovación de la piel y cicatrices",
     color: "var(--color-gold)",
-    image: { src: "/images/laser-co2-cuidados.webp", alt: "Procedimiento con láser CO2 fraccionado en consultorio", width: 960, height: 655 },
+    image: { src: "/images/laser-co2-procedimiento.webp", alt: "Procedimiento con láser CO2 fraccionado en consultorio", width: 960, height: 1280 },
     before: [
       "Evitar el sol directo los 3 días anteriores. Si tiene la piel bronceada, informar antes: puede ser mejor esperar.",
       "Suspender retinol, tretinoína y exfoliantes 5 a 7 días antes.",
@@ -318,7 +318,7 @@ export default function CuidadosPage() {
                 alt={treatment.image.alt}
                 width={treatment.image.width}
                 height={treatment.image.height}
-                style={{ width: "100%", maxWidth: "42rem", height: "auto", borderRadius: "2px", marginBottom: "2rem", display: "block" }}
+                style={{ width: "100%", maxWidth: "28rem", height: "auto", borderRadius: "2px", marginBottom: "2rem", display: "block" }}
               />
             )}
 

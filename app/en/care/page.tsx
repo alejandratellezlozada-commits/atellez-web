@@ -158,7 +158,7 @@ const treatments: Treatment[] = [
     name: "Fractional CO2 Laser",
     subtitle: "Skin renewal and scars",
     color: "var(--color-gold)",
-    image: { src: "/images/laser-co2-cuidados.webp", alt: "Fractional CO2 laser procedure in the office", width: 960, height: 655 },
+    image: { src: "/images/laser-co2-procedimiento.webp", alt: "Fractional CO2 laser procedure in the office", width: 960, height: 1280 },
     before: [
       "Avoid direct sun for the 3 days before. If your skin is tanned, let us know beforehand: it may be better to wait.",
       "Stop retinol, tretinoin and exfoliants 5 to 7 days before.",
@@ -317,7 +317,7 @@ export default function CuidadosPage() {
                 alt={treatment.image.alt}
                 width={treatment.image.width}
                 height={treatment.image.height}
-                style={{ width: "100%", maxWidth: "42rem", height: "auto", borderRadius: "2px", marginBottom: "2rem", display: "block" }}
+                style={{ width: "100%", maxWidth: "28rem", height: "auto", borderRadius: "2px", marginBottom: "2rem", display: "block" }}
               />
             )}
 
