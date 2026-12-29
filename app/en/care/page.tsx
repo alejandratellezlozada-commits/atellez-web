@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import Image from "next/image";
 import { alternatesFor } from "@/lib/i18n";
 
 export const metadata: Metadata = {
@@ -23,6 +24,7 @@ interface Treatment {
   before: string[];
   after: string[];
   note?: string;
+  image?: { src: string; alt: string; width: number; height: number };
 }
 
 const treatments: Treatment[] = [
@@ -156,6 +158,7 @@ const treatments: Treatment[] = [
     name: "Fractional CO2 Laser",
     subtitle: "Skin renewal and scars",
     color: "var(--color-gold)",
+    image: { src: "/images/laser-co2-cuidados.webp", alt: "Fractional CO2 laser procedure in the office", width: 960, height: 655 },
     before: [
       "Avoid direct sun for the 3 days before. If your skin is tanned, let us know beforehand: it may be better to wait.",
       "Stop retinol, tretinoin and exfoliants 5 to 7 days before.",
@@ -307,6 +310,16 @@ export default function CuidadosPage() {
                 </p>
               )}
             </div>
+
+            {treatment.image && (
+              <Image
+                src={treatment.image.src}
+                alt={treatment.image.alt}
+                width={treatment.image.width}
+                height={treatment.image.height}
+                style={{ width: "100%", maxWidth: "42rem", height: "auto", borderRadius: "2px", marginBottom: "2rem", display: "block" }}
+              />
+            )}
 
             {/* Before / After grid */}
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">

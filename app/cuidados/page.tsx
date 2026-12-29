@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { alternatesFor } from "@/lib/i18n";
 import Link from "next/link";
+import Image from "next/image";
 
 export const metadata: Metadata = {
   title: "Cuidados Antes y Después de Procedimientos — Dra. Téllez",
@@ -23,6 +24,7 @@ interface Treatment {
   before: string[];
   after: string[];
   note?: string;
+  image?: { src: string; alt: string; width: number; height: number };
 }
 
 const treatments: Treatment[] = [
@@ -156,6 +158,7 @@ const treatments: Treatment[] = [
     name: "Láser CO2 Fraccionado",
     subtitle: "Renovación de la piel y cicatrices",
     color: "var(--color-gold)",
+    image: { src: "/images/laser-co2-cuidados.webp", alt: "Procedimiento con láser CO2 fraccionado en consultorio", width: 960, height: 655 },
     before: [
       "Evitar el sol directo los 3 días anteriores. Si tiene la piel bronceada, informar antes: puede ser mejor esperar.",
       "Suspender retinol, tretinoína y exfoliantes 5 a 7 días antes.",
@@ -308,6 +311,16 @@ export default function CuidadosPage() {
                 </p>
               )}
             </div>
+
+            {treatment.image && (
+              <Image
+                src={treatment.image.src}
+                alt={treatment.image.alt}
+                width={treatment.image.width}
+                height={treatment.image.height}
+                style={{ width: "100%", maxWidth: "42rem", height: "auto", borderRadius: "2px", marginBottom: "2rem", display: "block" }}
+              />
+            )}
 
             {/* Before / After grid */}
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
