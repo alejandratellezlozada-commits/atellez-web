@@ -365,6 +365,11 @@ export default async function ServicePage({ params }: Props) {
                     </div>
                   ))}
                 </div>
+                {slug === "laser-co2" && (
+                  <Link href="/cuidados#laser-co2" style={{ display: "inline-block", marginTop: "1.25rem", fontSize: "0.875rem", fontWeight: 500, color: "var(--color-primary)" }}>
+                    Ver la guía completa de antes y después →
+                  </Link>
+                )}
               </div>
 
               {/* Por qué con la Dra. Téllez */}

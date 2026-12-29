@@ -5,12 +5,12 @@ import { alternatesFor } from "@/lib/i18n";
 export const metadata: Metadata = {
   title: "Pre- and Post-Procedure Care — Dr. Téllez",
   description:
-    "Pre- and post-procedure recommendations for botulinum toxin, hyaluronic acid in the lips, cheeks and under-eyes, and Sculptra. Instructions from Dr. Alejandra Téllez, dermatologist in Bogotá.",
+    "Pre- and post-procedure recommendations for botulinum toxin, hyaluronic acid in the lips, cheeks and under-eyes, Sculptra and CO2 laser. Instructions from Dr. Alejandra Téllez, dermatologist in Bogotá.",
   alternates: alternatesFor("/cuidados", "en"),
   openGraph: {
     title: "Pre- and Post-Procedure Care — Dr. Alejandra Téllez",
     description:
-      "Everything you need to know before and after your Botox, hyaluronic acid or Sculptra treatment.",
+      "Everything you need to know before and after your Botox, hyaluronic acid, Sculptra or CO2 laser treatment.",
     url: "https://alejandratellezderma.com/en/care",
   },
 };
@@ -150,6 +150,34 @@ const treatments: Treatment[] = [
       "Use sun protection daily to protect your skin during the regeneration process.",
     ],
     note: "Sculptra is a biostimulator, not a filler. Its results are gradual and natural, and can last up to 2 to 3 years.",
+  },
+  {
+    id: "laser-co2",
+    name: "Fractional CO2 Laser",
+    subtitle: "Skin renewal and scars",
+    color: "var(--color-gold)",
+    before: [
+      "Avoid direct sun for the 3 days before. If your skin is tanned, let us know beforehand: it may be better to wait.",
+      "Stop retinol, tretinoin and exfoliants 5 to 7 days before.",
+      "If you have had cold sores, tell us in advance so you can receive a preventive antiviral.",
+      "Tell us if you are pregnant or breastfeeding, take or have taken isotretinoin, or are prone to keloids.",
+      "Do not stop prescribed medications without medical approval.",
+      "Arrive with clean skin, without makeup or creams.",
+      "Set aside 7 to 10 days without events or sunny trips.",
+    ],
+    after: [
+      "A burning feeling, like a sunburn, is normal for a few hours.",
+      "On days 1 to 3 you will have redness, swelling and tiny dark dots.",
+      "On days 4 to 7 you will see fine scabs and peeling. They fall off on their own: do not pick or scratch them, as this can leave marks or scars.",
+      "Wash gently with your hands and pat dry, without rubbing.",
+      "Apply the repairing cream you were given every 4 to 6 hours.",
+      "Avoid direct sun for 4 to 6 weeks and use SPF 50+ sunscreen from the day you are told to start.",
+      "Do not wear makeup until all the scabs have fallen off, or use retinol, acids or exfoliants until approved.",
+      "Avoid intense exercise, saunas and pools for the first 3 days.",
+      "Attend your follow-up visit at 7-10 days.",
+      "Contact us right away if you have increasing pain, pus, fever, blisters or redness that gets worse.",
+    ],
+    note: "Skin stays pink and fades over 2 to 4 weeks. The best result is seen between 3 and 6 months.",
   },
 ];
 

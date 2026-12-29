@@ -5,12 +5,12 @@ import Link from "next/link";
 export const metadata: Metadata = {
   title: "Cuidados Antes y Después de Procedimientos — Dra. Téllez",
   description:
-    "Recomendaciones pre y post procedimiento para toxina botulínica, ácido hialurónico en labios, pómulos y ojeras, y Sculptra. Instrucciones de la Dra. Alejandra Téllez, dermatóloga en Bogotá.",
+    "Recomendaciones pre y post procedimiento para toxina botulínica, ácido hialurónico en labios, pómulos y ojeras, Sculptra y láser CO2. Instrucciones de la Dra. Alejandra Téllez, dermatóloga en Bogotá.",
   alternates: alternatesFor("/cuidados", "es"),
   openGraph: {
     title: "Cuidados Pre y Post Procedimiento — Dra. Alejandra Téllez",
     description:
-      "Todo lo que necesitas saber antes y después de tu tratamiento con botox, ácido hialurónico o Sculptra.",
+      "Todo lo que necesitas saber antes y después de tu tratamiento con botox, ácido hialurónico, Sculptra o láser CO2.",
     url: "https://alejandratellezderma.com/cuidados",
   },
 };
@@ -150,6 +150,34 @@ const treatments: Treatment[] = [
       "Usar protección solar diariamente para proteger la piel durante el proceso de regeneración.",
     ],
     note: "Sculptra es un bioestimulador, no un filler. Sus resultados son graduales y naturales, y pueden durar hasta 2 a 3 años.",
+  },
+  {
+    id: "laser-co2",
+    name: "Láser CO2 Fraccionado",
+    subtitle: "Renovación de la piel y cicatrices",
+    color: "var(--color-gold)",
+    before: [
+      "Evitar el sol directo los 3 días anteriores. Si tiene la piel bronceada, informar antes: puede ser mejor esperar.",
+      "Suspender retinol, tretinoína y exfoliantes 5 a 7 días antes.",
+      "Si ha tenido herpes labial, avisar con anticipación para recibir un antiviral preventivo.",
+      "Informar si está en embarazo o lactancia, si toma o tomó isotretinoína, o si tiene tendencia a queloides.",
+      "No suspender medicamentos formulados sin autorización médica.",
+      "Llegar con la piel limpia, sin maquillaje ni cremas.",
+      "Reservar de 7 a 10 días sin eventos ni viajes de sol.",
+    ],
+    after: [
+      "Es normal sentir ardor, como una quemadura de sol, por unas horas.",
+      "Entre los días 1 y 3 habrá enrojecimiento, hinchazón y puntitos oscuros.",
+      "Entre los días 4 y 7 aparecen costras finas y descamación. Se caen solas: no arrancarlas ni rascarlas, porque pueden quedar manchas o cicatrices.",
+      "Lavar la piel suavemente con las manos y secar con toques, sin frotar.",
+      "Aplicar la crema reparadora indicada cada 4 a 6 horas.",
+      "Evitar el sol directo de 4 a 6 semanas y usar protector solar FPS 50+ desde que se le indique.",
+      "No usar maquillaje hasta que caigan todas las costras, ni retinol, ácidos o exfoliantes hasta tener autorización.",
+      "Evitar ejercicio intenso, sauna y piscina los primeros 3 días.",
+      "Asistir al control a los 7-10 días.",
+      "Escribir de inmediato si hay dolor que aumenta, pus, fiebre, ampollas o enrojecimiento que empeora.",
+    ],
+    note: "La piel queda rosada y se aclara en 2 a 4 semanas. El mejor resultado se ve entre los 3 y 6 meses.",
   },
 ];
 
